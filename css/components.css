@@ -80,6 +80,8 @@
 .pair-col{padding:clamp(24px,3vw,40px);background:var(--tone)}
 .pair-col h4{font-size:var(--step-head);letter-spacing:-.03em}
 .kv{margin:20px 0 0;display:grid;gap:12px}
+.pair-col .runin-list{margin-top:20px}
+.pair-note{margin-top:clamp(24px,3vw,40px)}
 .kv div{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:16px}
 .kv dt{font-family:var(--font-display);font-size:var(--step-small);font-weight:600;color:var(--ink-soft);padding-top:.2em}
 .kv dd{margin:0;font-variant-numeric:tabular-nums}

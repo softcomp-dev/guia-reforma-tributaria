@@ -75,6 +75,7 @@
         <a href="#exemplo-servico">Exemplo: serviço</a>
         <a href="#credito">Débito menos crédito</a>
         <a href="#simulador">Simulador de 2026</a>
+        <a href="#apuracao-assistida">Apuração assistida de 2027</a>
       </details>
 
       <details>
@@ -121,7 +122,7 @@
         </a>
         <a class="folder" href="#parte-2" style="--tab-x:25%">
           <span class="folder-tab">Cálculo</span>
-          <span class="folder-body"><strong>Base, crédito e exemplos com números</strong><span>Venda de bobinas, serviço e simulador</span></span>
+          <span class="folder-body"><strong>Base, crédito e exemplos com números</strong><span>Venda de bobinas, serviço, simulador e apuração assistida</span></span>
         </a>
         <a class="folder" href="#parte-3" style="--tab-x:50%">
           <span class="folder-tab">Imposto Seletivo</span>
@@ -327,7 +328,7 @@
     <section class="part-intro part-two" id="parte-2" data-title="Cálculo">
       <div class="part-copy">
         <h2>Cálculo</h2>
-        <p>Como a base é montada, como o crédito funciona e um simulador para testar os números de 2026.</p>
+        <p>Como a base é montada, como o crédito funciona, um simulador para testar os números de 2026 e a apuração assistida da CBS em 2027.</p>
       </div>
           <figure class="part-figure">
         <img src="assets/a-bessemer-steel-converter-lccn90715020.jpg" width="1400" height="1758" alt="Gravura antiga de um conversor Bessemer despejando aço em uma usina." loading="lazy" decoding="async" style="object-position:50% 35%">
@@ -509,6 +510,73 @@
             <li>Some os dois e confira com a nota.</li>
           </ol>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="apuracao-assistida" data-title="Apuração Assistida da CBS em 2027">
+      <div class="section-head">
+        <h3 class="section-title">Apuração Assistida da CBS em 2027</h3>
+        <p class="lead">A partir de 2027, a Receita Federal monta todo mês o cálculo da CBS já preenchido, a partir das notas fiscais da empresa. A empresa confere, ajusta se precisar e paga.</p>
+      </div>
+      <ol class="years">
+        <li>
+          <strong class="year">No mês</strong>
+          <div><h4>A empresa vende e compra</h4><p>As notas de venda geram débito de CBS. As notas de compra geram crédito, que só vale depois que o tributo da compra for pago (LC 214, art. 47).</p></div>
+        </li>
+        <li>
+          <strong class="year">Até o dia 15</strong>
+          <div><h4>A Receita apresenta a apuração</h4><p>No mês seguinte, a Receita mostra os débitos, os créditos e o valor a recolher, calculados com base nas notas fiscais, nos pagamentos e em outras informações da empresa. Para quem entrega a Declaração de Regimes Específicos (DeRE), o prazo é o dia 20 (Decreto 12.955/2026, art. 46).</p></div>
+        </li>
+        <li>
+          <strong class="year">Fim do mês</strong>
+          <div><h4>Conferir, ajustar e pagar</h4><p>Até o último dia útil do mês seguinte, a empresa faz os ajustes para mais ou para menos e paga o saldo. Confirmar ou ajustar a apuração vale como confissão de dívida (LC 214, art. 46, § 3º).</p></div>
+        </li>
+        <li>
+          <strong class="year">Sem resposta</strong>
+          <div><h4>O silêncio também conta</h4><p>Se ninguém se manifestar no prazo, o saldo calculado pela Receita é considerado correto e já pode ser cobrado (LC 214, art. 46, § 4º).</p></div>
+        </li>
+      </ol>
+      <h4 class="sub-title">O que saber antes de começar</h4>
+      <ul class="runin-list cols">
+        <li><strong>É de uso obrigatório.</strong> A empresa não faz um cálculo paralelo: ela parte da apuração da Receita e só pode corrigi-la com ajustes (Decreto 12.955/2026, art. 46, § 2º).</li>
+        <li><strong>A nota é a matéria-prima.</strong> Como o cálculo parte dos documentos fiscais, um erro na nota aparece na apuração. A correção é feita com um novo documento, que depende do aceite do comprador (Decreto 12.955/2026, art. 59).</li>
+        <li><strong>IBS ainda em teste.</strong> Em 2027, o IBS segue com alíquota de teste. Os prazos da apuração do IBS dependem de regras do Comitê Gestor.</li>
+        <li><strong>Simples Nacional.</strong> Quem está no Simples e não optou pelo regime regular continua pagando a CBS pelo DAS, pelas regras do Simples (LC 214, art. 41). Confirme com o contador como fica o seu caso.</li>
+      </ul>
+      <h4 class="sub-title">Quem faz o quê</h4>
+      <p class="lead">Perante a Receita, a responsável é a empresa: é ela que confirma a apuração. Na prática, o trabalho se divide entre o sistema que emite as notas e o contador que fecha a apuração.</p>
+      <div class="pair">
+        <div class="pair-col">
+          <h4>O ERP</h4>
+          <ul class="runin-list">
+            <li><strong>Emite as notas corretamente.</strong> NF-e e NFC-e com o grupo de IBS e CBS, CST e cClassTrib em cada item.</li>
+            <li><strong>Aplica as alíquotas de cada fase.</strong> As de teste em 2026 e as da transição a partir de 2027.</li>
+            <li><strong>Acompanha as notas técnicas.</strong> Mantém o sistema atualizado com as novas regras de validação.</li>
+            <li><strong>Não fecha a apuração.</strong> O ERP não acessa o portal da Receita nem confirma, ajusta ou fecha a Apuração Assistida.</li>
+          </ul>
+        </div>
+        <div class="pair-col">
+          <h4>O contador</h4>
+          <ul class="runin-list">
+            <li><strong>Acessa a apuração.</strong> Entra no portal da Receita em nome da empresa.</li>
+            <li><strong>Confere os números.</strong> Compara débitos, créditos e valor a recolher com as notas de venda e de compra.</li>
+            <li><strong>Faz os ajustes.</strong> Lança as correções para mais ou para menos e fecha a apuração no prazo.</li>
+            <li><strong>Orienta o pagamento.</strong> Garante que o saldo seja pago até o último dia útil do mês seguinte.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="lead pair-note">Para os clientes SoftComp que não usam o módulo fiscal, a conferência, os ajustes e o fechamento da Apuração Assistida são feitos pelo escritório de contabilidade. O ERP emite as notas; quem fecha a apuração é o contador.</p>
+      <aside class="notice" aria-labelledby="apuracao-alerta">
+        <h4 id="apuracao-alerta">Converse com a sua contabilidade agora</h4>
+        <p>Pela regra geral, a primeira apuração é a de janeiro de 2027, conferida e paga em fevereiro. Combine desde já com o seu contador quem acessa o portal, como ele recebe as notas todo mês e quem corrige uma nota com erro. Assim a virada do ano não vira gargalo.</p>
+      </aside>
+      <h4 class="sub-title">Para combinar com o contador</h4>
+      <div class="interactive-checklist">
+        <label><input type="checkbox"> Quem vai acessar a Apuração Assistida no portal da Receita, e com qual autorização?</label>
+        <label><input type="checkbox"> Como o contador recebe as notas de venda e de compra todo mês?</label>
+        <label><input type="checkbox"> Quem confere os créditos das compras?</label>
+        <label><input type="checkbox"> Quem corrige uma nota emitida com erro, e em quanto tempo?</label>
+        <label><input type="checkbox"> O fechamento cabe até o último dia útil do mês seguinte?</label>
       </div>
     </section>
 
