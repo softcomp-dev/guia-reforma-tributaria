@@ -29,8 +29,9 @@
 .folder{--fill:#E6E7E6;--fill-ink:#1D2022;position:relative;display:block;padding:20px clamp(20px,3vw,40px) 58px;background:var(--fill);color:var(--fill-ink);text-decoration:none;transition:transform 200ms var(--ease-out)}
 .folder:nth-child(1){--fill:#F3F3F1}
 .folder:nth-child(2){--fill:#C59A3D}
-.folder:nth-child(3){--fill:#B9BCBE}
-.folder:nth-child(4){--fill:#8E9396;padding-bottom:40px}
+.folder:nth-child(3){--fill:#D5D7D7}
+.folder:nth-child(4){--fill:#B9BCBE}
+.folder:nth-child(5){--fill:#8E9396;padding-bottom:40px}
 .folder+.folder{margin-top:-14px}
 .folder-tab{position:absolute;bottom:100%;left:calc(var(--tab-x) + 8px);display:flex;align-items:center;height:38px;padding:0 26px;background:var(--fill);font-family:var(--font-display);font-weight:700;font-size:.9375rem;white-space:nowrap;clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 100%,0 100%)}
 .folder-body{display:grid;gap:4px;font-family:var(--font-display)}
@@ -48,6 +49,11 @@
 .part-two{--fill-ink:#1D2022;background:#C59A3D}
 .part-three{--fill-ink:#1D2022;background:#B9BCBE}
 .part-four{--fill-ink:var(--on-dark);background:var(--graphite-deep)}
+.part-five{--fill-ink:var(--ink);background:var(--tone-strong);grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.part-five h2{font-size:clamp(2.4rem,1.2rem + 3.4vw,4.5rem)}
+@media (max-width:900px){.part-five{grid-template-columns:1fr}}
+.part-five .receipt{background:var(--paper)}
+.part-five .receipt-foot{font-size:var(--step-small);max-width:none}
 
 /* ---------- Linha de fatos ---------- */
 .intro-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
@@ -243,6 +249,7 @@
   .folder:nth-child(2) .folder-tab{left:calc(50% - 60px)}
   .folder:nth-child(3) .folder-tab{right:4px}
   .folder:nth-child(4) .folder-tab{left:4px}
+  .folder:nth-child(5) .folder-tab{left:calc(50% - 60px)}
   .folders{padding-top:38px}
 }
 @media (max-width:420px){
@@ -320,6 +327,7 @@
   .folder:nth-child(2){animation-delay:320ms}
   .folder:nth-child(3){animation-delay:400ms}
   .folder:nth-child(4){animation-delay:480ms}
+  .folder:nth-child(5){animation-delay:560ms}
 }
 
 /* ---------- Impressão e PDF ---------- */
