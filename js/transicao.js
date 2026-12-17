@@ -14,7 +14,7 @@
 
   const table = {
     pis: year => year <= 2026 ? [1, 'integrais'] : [0, 'extintos'],
-    ipi: year => year <= 2026 ? [1, 'integral'] : [0, 'zerado, exceto Zona Franca'],
+    ipi: year => year <= 2026 ? [1, 'integral'] : year === 2027 ? [0, 'zerado, com exceções'] : [0, 'zerado, exceto Zona Franca'],
     icms: icmsIss,
     iss: icmsIss,
     cbs: year => year <= 2026 ? [.08, 'teste de 0,9%'] : year === 2027 ? [1, 'cobrada, 10,4%'] : year === 2028 ? [1, 'cobrada, 0,1 ponto a menos'] : [1, 'cobrada'],
@@ -29,7 +29,7 @@
 
   const summaries = {
     2026: 'Ano de teste. Tudo segue como antes, mais CBS de 0,9% e IBS de 0,1% destacados na nota e compensados com PIS e Cofins.',
-    2027: 'A CBS, de 10,4%, substitui PIS e Cofins, o IPI vai a zero e começa o Imposto Seletivo. ICMS e ISS seguem integrais e o IBS continua em teste.',
+    2027: 'A CBS, de 10,4%, substitui PIS e Cofins, o IPI vai a zero, com exceções, e o Imposto Seletivo começa em 2 de fevereiro. ICMS e ISS seguem integrais e o IBS continua em teste.',
     2028: 'Mesmo modelo de 2027: CBS cobrada, IBS em teste, ICMS e ISS integrais.',
     2029: 'ICMS e ISS caem para 9/10 da alíquota, e o IBS sobe para compensar.',
     2030: 'ICMS e ISS caem para 8/10 da alíquota, e o IBS sobe para compensar.',
