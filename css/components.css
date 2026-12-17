@@ -80,6 +80,7 @@
 .swap-table tbody th{font-family:var(--font-display);font-weight:700;white-space:nowrap}
 .swap-table td:nth-child(2){color:var(--ink-soft);white-space:nowrap}
 .due-table td:nth-child(2){color:inherit;white-space:normal}
+.dates-table td{font-variant-numeric:tabular-nums;white-space:nowrap}
 .table-wrap + .runin-list{margin-top:clamp(24px,3vw,40px)}
 
 /* ---------- Pares (CBS e IBS, entra e não entra) ---------- */
@@ -113,7 +114,7 @@
 .receipt figcaption{font-weight:700;font-size:var(--step-body);margin-bottom:18px}
 .receipt dl{margin:0;display:grid;gap:12px}
 .receipt dl div{display:flex;align-items:baseline;gap:8px}
-.receipt dt{flex:none;max-width:65%}
+.receipt dt{flex:0 1 auto;min-width:0;max-width:65%}
 .receipt dl div::after{content:"";order:1;flex:1;min-width:16px;border-bottom:3px dotted var(--steel);transform:translateY(-4px)}
 .receipt dd{order:2;margin:0;font-weight:600;white-space:nowrap}
 .receipt dl .strong dt,.receipt dl .strong dd{font-weight:700}
